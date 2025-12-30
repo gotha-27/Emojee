@@ -1,0 +1,67 @@
+*{
+    margin:0%;
+    padding:0%;
+} 
+body{
+    background-color:rgb(255,223,187);
+   
+}
+.container{
+    height:100vh;
+    font-family:Arial, Helvetica, sans-serif;
+}
+h1{
+    text-align:center;
+    font-size: 50px;
+}
+.outer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top :10px;
+    padding:10px;
+    gap:30px;
+}
+.button-list{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    padding: 10px;
+    border-radius: 10px;
+}
+/* to give height and width of the item box */
+.item{
+    padding:8px;
+    background-color: #FCA568;
+    border-radius: 8px;
+    border: none;
+}
+/* none will remove the border of the search bar */
+#search{
+    padding: 10px; 
+    border-radius: 15px;
+    width: 250px;
+    border: none;
+}
+
+
+#emoji-list{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+    font-size: 32px;
+}
+
+.emoji-container{
+    padding: 10px;
+    margin-top: 20px;
+    height:50px;
+    width: 50px;
+    background-color: #F8c8a8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
